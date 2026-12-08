@@ -1,4 +1,4 @@
-const BACKEND = 'https://docmind-backend-production-7c8c.up.railway.app'
+const BACKEND = 'https://docmind-65634205430.us-central1.run.app'
 
 export default {
   async fetch(request, env) {
